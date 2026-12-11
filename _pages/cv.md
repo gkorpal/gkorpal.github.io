@@ -51,6 +51,7 @@ Awards and Scholarships
 
 Conferences and Workshops
 ------
+* [Asiacrypt 2026](https://asiacrypt.iacr.org/2026/) and [MathPQC 2026](https://mathpqc.github.io/mathpqc-website/), The Hong Kong Polytechnic University (PolyU), Hong Kong (Dec 07-11, 2026)
 * [Cryptology Conclave](https://web.archive.org/web/20260123134517/https://ccs.iith.ac.in/crypto_conclave_26/index_1.html), Indian Institute of Technology Hyderabad, Kandi (Jan 22-23, 2026)
 * [SIAM Mini-Conference 2025](https://web.archive.org/web/20250502234211/https://www.mariumyousuf.com/siam.arizona.github.io/), University of Arizona, Tucson (May 02, 2025)
 * [Abelian Varieties](https://swc-math.github.io/aws/2024/index.html), Southwest Center for Arithmetic Geometry (Arizona Winter School 2024), Tucson (March 02-06, 2024)
